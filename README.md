@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.svg">
-  <img src="assets/profile-hero-light.svg" width="1120" alt="Pralav Singh — Machine learning and open source. Blue curves form a landscape beneath a vermilion sun.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.svg?v=2">
+  <img src="assets/profile-hero-light.svg?v=2" width="1120" alt="Pralav Singh — Machine learning and open source. Blue curves form a landscape beneath a vermilion sun.">
 </picture>
 
 <p>
