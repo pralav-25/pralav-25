@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-hero-light.svg?v=2">
-  <img src="assets/profile-hero-light.svg?v=2" width="1120" alt="Pralav Singh — Machine learning and open source. Blue curves form a landscape beneath a vermilion sun.">
-</picture>
+<a href="https://pralav-25.github.io/pairglass/"><img src="assets/pralav-pairglass.jpg" width="1120" alt="Pralav Singh (@pralav-25) — AI/ML Developer and Open Source Contributor. Open the Pairglass demo. The two lenses highlight 12 newly failing examples in orange."></a>
 
 <p>
   <a href="https://pralav-singh-portfolio.vercel.app"><img src="assets/link-portfolio.svg" width="188" height="40" alt="Explore my portfolio"></a>
