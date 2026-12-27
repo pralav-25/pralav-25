@@ -36,44 +36,73 @@ def svg(width, height, title, description, body):
     )
 
 
+def ridge(path, tone, steps, dx, dy):
+    """Repeat a crest at increasing intervals, masking the more distant hills."""
+    strokes = []
+    for i in range(steps):
+        distance = i * dy + 0.24 * i * i
+        weight = 2.4 - 1.1 * i / steps
+        opacity = (1 - i / steps) ** 1.25
+        strokes.append(
+            f'<path d="{path}" transform="translate({i * dx} {distance:.2f})" '
+            f'stroke-width="{weight:.2f}" stroke-opacity="{opacity:.3f}"/>'
+        )
+    return (
+        f'<path d="{path} V420 H-140 Z" fill="url(#sky)"/>\n'
+        f'<g fill="none" stroke="url(#{tone})">\n'
+        + "\n".join(strokes)
+        + "\n</g>"
+    )
+
+
 def hero(theme):
-    t = THEMES[theme]
-    lines = "".join(f'<path d="M{x} 0v360"/>' for x in range(720, 1121, 40))
-    lines += "".join(f'<path d="M720 {y}h400"/>' for y in range(0, 361, 40))
+    """A pair of drifting curves, in daylight and after dark."""
+    if theme == "dark":
+        sky, horizon = "#031526", "#0b263b"
+        ink, muted = "#f6f7ee", "#a9c8d9"
+        far, middle, crest, water = "#235478", "#459be3", "#b2efdf", "#2377e8"
+        sun = "#ff5827"
+    else:
+        sky, horizon = "#faf8ef", "#e1f0f1"
+        ink, muted = "#10283e", "#355571"
+        far, middle, crest, water = "#8eb0c2", "#2971b1", "#006e79", "#15518a"
+        sun = "#fa5425"
+
+    distant = "M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137"
+    left = "M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180"
+    right = "M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157"
+    near = "M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268"
     return svg(
         1120,
-        360,
-        "Pralav Singh — Data. Code. Things that work.",
-        "Python, data science and machine learning. Open to internships. A geometric data-to-software illustration accompanies the introduction.",
-        f'''
-<defs><clipPath id="frame"><rect width="1120" height="360" rx="20"/></clipPath></defs>
+        350,
+        "Pralav Singh — Machine learning and open source",
+        "Two sets of blue data curves form a landscape beneath a vermilion sun.",
+        f"""
+<defs>
+  <clipPath id="frame"><rect width="1120" height="350" rx="18"/></clipPath>
+  <linearGradient id="sky" gradientUnits="userSpaceOnUse" x2="0" y2="350">
+    <stop stop-color="{sky}"/><stop offset="1" stop-color="{horizon}"/>
+  </linearGradient>
+  <linearGradient id="far"><stop stop-color="{far}"/><stop offset="1" stop-color="{far}"/></linearGradient>
+  <linearGradient id="middle" x2="0" y2="1">
+    <stop stop-color="{middle}"/><stop offset="1" stop-color="{far}"/>
+  </linearGradient>
+  <linearGradient id="crest" x2="0" y2="1">
+    <stop stop-color="{crest}"/><stop offset=".44" stop-color="{middle}"/><stop offset="1" stop-color="{water}"/>
+  </linearGradient>
+</defs>
 <g clip-path="url(#frame)">
-<rect width="1120" height="360" fill="{t["bg"]}"/>
-<g fill="none" stroke="{t["line"]}" opacity=".65">{lines}</g>
-<circle cx="972" cy="182" r="161" fill="{t["accent"]}" opacity=".07"/>
-<path d="M46 52h26" stroke="{t["accent"]}" stroke-width="4"/>
-<text x="86" y="57" font-family="{MONO}" font-size="14" letter-spacing="2" fill="{t["muted"]}">PYTHON BUILDER / INDIA</text>
-<text x="44" y="142" font-size="76" font-weight="700" letter-spacing="-3.5" fill="{t["ink"]}">Pralav Singh<tspan fill="{t["accent"]}">.</tspan></text>
-<text x="48" y="200" font-size="32" font-weight="600" letter-spacing="-.7" fill="{t["ink"]}">Data. Code. Things that work.</text>
-<text x="48" y="235" font-size="20" fill="{t["muted"]}">Machine learning, useful APIs, and interactive experiments.</text>
-<rect x="46" y="276" width="455" height="40" rx="20" fill="{t["panel"]}" stroke="{t["line"]}"/>
-<circle cx="67" cy="296" r="5" fill="{t["accent"]}"/>
-<text x="84" y="301" font-family="{MONO}" font-size="13" letter-spacing=".4" fill="{t["ink"]}">OPEN TO DATA SCIENCE + ML INTERNSHIPS</text>
-<g fill="none" stroke="{t["accent"]}" stroke-width="1.5">
-<path d="m877 89 120 69v112l-120-69z" fill="{t["panel"]}"/>
-<path d="m877 89-75 44v112l75-44m-75-68 120 69 75-44m-75 44v112l-120-69m120 69 75-44"/>
-<path d="m827 148 120 69m-96-83 120 69m-94-87v113m24-99v113m23-99v113" opacity=".25"/>
-<circle cx="877" cy="89" r="5" fill="{t["accent"]}"/>
-<circle cx="802" cy="245" r="5" fill="{t["accent"]}"/>
-<circle cx="997" cy="158" r="5" fill="{t["accent"]}"/>
+<rect width="1120" height="350" fill="url(#sky)"/>
+<circle cx="772" cy="92" r="32" fill="{sun}"/>
+{ridge(distant, "far", 14, -2, 5)}
+<path d="{distant}" transform="translate(0 -9)" fill="none" stroke="{far}" stroke-width="3" stroke-linecap="round" stroke-dasharray=".1 12"/>
+{ridge(left, "crest", 17, -2, 5)}
+{ridge(right, "crest", 24, 3, 5)}
+{ridge(near, "middle", 16, 2, 6)}
+<text x="56" y="137" font-family="Georgia, 'Times New Roman', serif" font-size="86" letter-spacing="-3.6" fill="{ink}">Pralav Singh</text>
+<text x="61" y="189" font-size="26" letter-spacing=".35" fill="{muted}">Machine learning &amp; open source</text>
 </g>
-<rect x="948" y="54" width="120" height="37" rx="8" fill="{t["accent"]}"/>
-<text x="1008" y="78" font-family="{MONO}" font-size="17" text-anchor="middle" fill="{t["bg"]}">build()</text>
-<rect x="762" y="287" width="138" height="32" rx="7" fill="{t["panel"]}" stroke="{t["line"]}"/>
-<text x="831" y="309" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{t["ink"]}">idea → demo</text>
-</g>
-<rect x=".5" y=".5" width="1119" height="359" rx="20" fill="none" stroke="{t["line"]}"/>
-''',
+""",
     )
 
 

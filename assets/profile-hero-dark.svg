@@ -1,33 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
-<title id="title">Pralav Singh — Data. Code. Things that work.</title>
-<desc id="desc">Python, data science and machine learning. Open to internships. A geometric data-to-software illustration accompanies the introduction.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title desc">
+<title id="title">Pralav Singh — Machine learning and open source</title>
+<desc id="desc">Two sets of blue data curves form a landscape beneath a vermilion sun.</desc>
 <g font-family="Arial, Helvetica, sans-serif">
-<defs><clipPath id="frame"><rect width="1120" height="360" rx="20"/></clipPath></defs>
+<defs>
+  <clipPath id="frame"><rect width="1120" height="350" rx="18"/></clipPath>
+  <linearGradient id="sky" gradientUnits="userSpaceOnUse" x2="0" y2="350">
+    <stop stop-color="#031526"/><stop offset="1" stop-color="#0b263b"/>
+  </linearGradient>
+  <linearGradient id="far"><stop stop-color="#235478"/><stop offset="1" stop-color="#235478"/></linearGradient>
+  <linearGradient id="middle" x2="0" y2="1">
+    <stop stop-color="#459be3"/><stop offset="1" stop-color="#235478"/>
+  </linearGradient>
+  <linearGradient id="crest" x2="0" y2="1">
+    <stop stop-color="#b2efdf"/><stop offset=".44" stop-color="#459be3"/><stop offset="1" stop-color="#2377e8"/>
+  </linearGradient>
+</defs>
 <g clip-path="url(#frame)">
-<rect width="1120" height="360" fill="#10161b"/>
-<g fill="none" stroke="#2b373c" opacity=".65"><path d="M720 0v360"/><path d="M760 0v360"/><path d="M800 0v360"/><path d="M840 0v360"/><path d="M880 0v360"/><path d="M920 0v360"/><path d="M960 0v360"/><path d="M1000 0v360"/><path d="M1040 0v360"/><path d="M1080 0v360"/><path d="M1120 0v360"/><path d="M720 0h400"/><path d="M720 40h400"/><path d="M720 80h400"/><path d="M720 120h400"/><path d="M720 160h400"/><path d="M720 200h400"/><path d="M720 240h400"/><path d="M720 280h400"/><path d="M720 320h400"/><path d="M720 360h400"/></g>
-<circle cx="972" cy="182" r="161" fill="#d6f369" opacity=".07"/>
-<path d="M46 52h26" stroke="#d6f369" stroke-width="4"/>
-<text x="86" y="57" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="2" fill="#a8b5b6">PYTHON BUILDER / INDIA</text>
-<text x="44" y="142" font-size="76" font-weight="700" letter-spacing="-3.5" fill="#f4f5ed">Pralav Singh<tspan fill="#d6f369">.</tspan></text>
-<text x="48" y="200" font-size="32" font-weight="600" letter-spacing="-.7" fill="#f4f5ed">Data. Code. Things that work.</text>
-<text x="48" y="235" font-size="20" fill="#a8b5b6">Machine learning, useful APIs, and interactive experiments.</text>
-<rect x="46" y="276" width="455" height="40" rx="20" fill="#1a252a" stroke="#2b373c"/>
-<circle cx="67" cy="296" r="5" fill="#d6f369"/>
-<text x="84" y="301" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing=".4" fill="#f4f5ed">OPEN TO DATA SCIENCE + ML INTERNSHIPS</text>
-<g fill="none" stroke="#d6f369" stroke-width="1.5">
-<path d="m877 89 120 69v112l-120-69z" fill="#1a252a"/>
-<path d="m877 89-75 44v112l75-44m-75-68 120 69 75-44m-75 44v112l-120-69m120 69 75-44"/>
-<path d="m827 148 120 69m-96-83 120 69m-94-87v113m24-99v113m23-99v113" opacity=".25"/>
-<circle cx="877" cy="89" r="5" fill="#d6f369"/>
-<circle cx="802" cy="245" r="5" fill="#d6f369"/>
-<circle cx="997" cy="158" r="5" fill="#d6f369"/>
+<rect width="1120" height="350" fill="url(#sky)"/>
+<circle cx="772" cy="92" r="32" fill="#ff5827"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137 V420 H-140 Z" fill="url(#sky)"/>
+<g fill="none" stroke="url(#far)">
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(0 0.00)" stroke-width="2.40" stroke-opacity="1.000"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-2 5.24)" stroke-width="2.32" stroke-opacity="0.912"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-4 10.96)" stroke-width="2.24" stroke-opacity="0.825"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-6 17.16)" stroke-width="2.16" stroke-opacity="0.740"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-8 23.84)" stroke-width="2.09" stroke-opacity="0.657"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-10 31.00)" stroke-width="2.01" stroke-opacity="0.576"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-12 38.64)" stroke-width="1.93" stroke-opacity="0.497"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-14 46.76)" stroke-width="1.85" stroke-opacity="0.420"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-16 55.36)" stroke-width="1.77" stroke-opacity="0.347"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-18 64.44)" stroke-width="1.69" stroke-opacity="0.276"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-20 74.00)" stroke-width="1.61" stroke-opacity="0.209"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-22 84.04)" stroke-width="1.54" stroke-opacity="0.146"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-24 94.56)" stroke-width="1.46" stroke-opacity="0.088"/>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(-26 105.56)" stroke-width="1.38" stroke-opacity="0.037"/>
 </g>
-<rect x="948" y="54" width="120" height="37" rx="8" fill="#d6f369"/>
-<text x="1008" y="78" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" text-anchor="middle" fill="#10161b">build()</text>
-<rect x="762" y="287" width="138" height="32" rx="7" fill="#1a252a" stroke="#2b373c"/>
-<text x="831" y="309" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#f4f5ed">idea → demo</text>
+<path d="M-140 264 C110 214 193 344 427 243 S657 102 797 168 S999 42 1240 137" transform="translate(0 -9)" fill="none" stroke="#235478" stroke-width="3" stroke-linecap="round" stroke-dasharray=".1 12"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180 V420 H-140 Z" fill="url(#sky)"/>
+<g fill="none" stroke="url(#crest)">
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(0 0.00)" stroke-width="2.40" stroke-opacity="1.000"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-2 5.24)" stroke-width="2.34" stroke-opacity="0.927"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-4 10.96)" stroke-width="2.27" stroke-opacity="0.855"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-6 17.16)" stroke-width="2.21" stroke-opacity="0.785"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-8 23.84)" stroke-width="2.14" stroke-opacity="0.715"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-10 31.00)" stroke-width="2.08" stroke-opacity="0.647"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-12 38.64)" stroke-width="2.01" stroke-opacity="0.580"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-14 46.76)" stroke-width="1.95" stroke-opacity="0.515"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-16 55.36)" stroke-width="1.88" stroke-opacity="0.452"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-18 64.44)" stroke-width="1.82" stroke-opacity="0.390"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-20 74.00)" stroke-width="1.75" stroke-opacity="0.330"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-22 84.04)" stroke-width="1.69" stroke-opacity="0.272"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-24 94.56)" stroke-width="1.62" stroke-opacity="0.217"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-26 105.56)" stroke-width="1.56" stroke-opacity="0.164"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-28 117.04)" stroke-width="1.49" stroke-opacity="0.114"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-30 129.00)" stroke-width="1.43" stroke-opacity="0.069"/>
+<path d="M-140 259 C103 235 190 353 395 278 S567 129 721 211 S1038 138 1240 180" transform="translate(-32 141.44)" stroke-width="1.36" stroke-opacity="0.029"/>
 </g>
-<rect x=".5" y=".5" width="1119" height="359" rx="20" fill="none" stroke="#2b373c"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157 V420 H-140 Z" fill="url(#sky)"/>
+<g fill="none" stroke="url(#crest)">
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(0 0.00)" stroke-width="2.40" stroke-opacity="1.000"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(3 5.24)" stroke-width="2.35" stroke-opacity="0.948"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(6 10.96)" stroke-width="2.31" stroke-opacity="0.897"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(9 17.16)" stroke-width="2.26" stroke-opacity="0.846"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(12 23.84)" stroke-width="2.22" stroke-opacity="0.796"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(15 31.00)" stroke-width="2.17" stroke-opacity="0.747"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(18 38.64)" stroke-width="2.12" stroke-opacity="0.698"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(21 46.76)" stroke-width="2.08" stroke-opacity="0.650"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(24 55.36)" stroke-width="2.03" stroke-opacity="0.602"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(27 64.44)" stroke-width="1.99" stroke-opacity="0.556"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(30 74.00)" stroke-width="1.94" stroke-opacity="0.510"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(33 84.04)" stroke-width="1.90" stroke-opacity="0.465"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(36 94.56)" stroke-width="1.85" stroke-opacity="0.420"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(39 105.56)" stroke-width="1.80" stroke-opacity="0.377"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(42 117.04)" stroke-width="1.76" stroke-opacity="0.335"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(45 129.00)" stroke-width="1.71" stroke-opacity="0.293"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(48 141.44)" stroke-width="1.67" stroke-opacity="0.253"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(51 154.36)" stroke-width="1.62" stroke-opacity="0.214"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(54 167.76)" stroke-width="1.57" stroke-opacity="0.177"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(57 181.64)" stroke-width="1.53" stroke-opacity="0.141"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(60 196.00)" stroke-width="1.48" stroke-opacity="0.106"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(63 210.84)" stroke-width="1.44" stroke-opacity="0.074"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(66 226.16)" stroke-width="1.39" stroke-opacity="0.045"/>
+<path d="M-140 278 C170 238 318 394 621 275 S875 35 988 102 S1113 199 1240 157" transform="translate(69 241.96)" stroke-width="1.35" stroke-opacity="0.019"/>
+</g>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268 V420 H-140 Z" fill="url(#sky)"/>
+<g fill="none" stroke="url(#middle)">
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(0 0.00)" stroke-width="2.40" stroke-opacity="1.000"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(2 6.24)" stroke-width="2.33" stroke-opacity="0.922"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(4 12.96)" stroke-width="2.26" stroke-opacity="0.846"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(6 20.16)" stroke-width="2.19" stroke-opacity="0.771"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(8 27.84)" stroke-width="2.12" stroke-opacity="0.698"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(10 36.00)" stroke-width="2.06" stroke-opacity="0.626"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(12 44.64)" stroke-width="1.99" stroke-opacity="0.556"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(14 53.76)" stroke-width="1.92" stroke-opacity="0.487"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(16 63.36)" stroke-width="1.85" stroke-opacity="0.420"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(18 73.44)" stroke-width="1.78" stroke-opacity="0.356"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(20 84.00)" stroke-width="1.71" stroke-opacity="0.293"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(22 95.04)" stroke-width="1.64" stroke-opacity="0.234"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(24 106.56)" stroke-width="1.57" stroke-opacity="0.177"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(26 118.56)" stroke-width="1.51" stroke-opacity="0.123"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(28 131.04)" stroke-width="1.44" stroke-opacity="0.074"/>
+<path d="M-140 307 C104 232 224 409 552 305 S792 219 950 258 S1080 322 1240 268" transform="translate(30 144.00)" stroke-width="1.37" stroke-opacity="0.031"/>
+</g>
+<text x="56" y="137" font-family="Georgia, 'Times New Roman', serif" font-size="86" letter-spacing="-3.6" fill="#f6f7ee">Pralav Singh</text>
+<text x="61" y="189" font-size="26" letter-spacing=".35" fill="#a9c8d9">Machine learning &amp; open source</text>
+</g>
 </g>
 </svg>
