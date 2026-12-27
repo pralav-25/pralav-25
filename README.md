@@ -10,11 +10,20 @@
   <a href="https://pralav-25.github.io/shiftwatch/"><img src="assets/link-demo.svg" width="155" height="40" alt="Try the ShiftWatch dashboard"></a>
 </p>
 
-I build **Python tools that make data easier to trust and software easier to understand**. My focus: machine learning, data quality, and interfaces that let you explore what the code is doing.
+I'm Pralav, a B.Tech Artificial Intelligence student at SRMIST. I build Python tools for **model evaluation, data quality, and drift detection**. I'm looking for a data science or machine learning internship.
 
-**Based in India · Open to data science / ML internships**
+## What did the average miss?
 
-## A few things I've built
+I built [**Pairglass**](https://github.com/pralav-25/pairglass) to compare two model runs on the same examples. In a synthetic demo with 400 cases, overall accuracy rose from **80% to 85%**. On the 40 Hindi examples, it fell from **90% to 60%**. Twelve answers went from right to wrong. None went the other way.
+
+[**Inspect the 12 cases ↗**](https://pralav-25.github.io/pairglass/) · [Statistical method](https://github.com/pralav-25/pairglass/blob/main/docs/methodology.md) · [Run it in CI](https://github.com/pralav-25/pairglass#compare-your-own-results)
+
+## Recent builds
+
+- [**RingFind**](https://github.com/pralav-25/RingFind) · An iPhone prototype for visual search. Crop a screenshot on device before sending it to Google Lens, or use a separate shortcut to share the full image with permission.
+- [**RepoSentry**](https://github.com/pralav-25/RepoSentry) · A Python and Java desktop app that checks pinned dependencies against OSV advisories. Review findings by severity, keep scan history in SQLite, or export a CSV. [Sample repository](https://github.com/pralav-25/reposentry-demo)
+
+## More projects
 
 <table>
 <tr>
@@ -26,7 +35,7 @@ I build **Python tools that make data easier to trust and software easier to und
 </picture>
 <h3>ShiftWatch</h3>
 <p><strong>What happens when the data changes?</strong></p>
-<p>A reproducible ML experiment and drift-monitoring dashboard. Compare models, explore synthetic shifts, or bring your own numerical CSVs.</p>
+<p>In a UCI Wine experiment, shifting four features synthetically dropped accuracy from 98.1% to 53.7%. Explore each feature in the dashboard.</p>
 <p><code>Python</code> <code>scikit-learn</code> <code>pandas</code> <code>React</code></p>
 <p><a href="https://pralav-25.github.io/shiftwatch/"><strong>Try the dashboard ↗</strong></a> · <a href="https://github.com/pralav-25/shiftwatch">Code</a> · <a href="https://github.com/pralav-25/shiftwatch/blob/main/notebooks/wine-monitoring-analysis.ipynb">Notebook</a></p>
 </td>
@@ -38,7 +47,7 @@ I build **Python tools that make data easier to trust and software easier to und
 </picture>
 <h3>Dataset Gate</h3>
 <p><strong>Catch bad data before the pipeline does.</strong></p>
-<p>Catch broken CSV data in GitHub Actions. Validate contracts, keep downloadable reports when a check fails, and explore results offline.</p>
+<p>Check CSVs against 46 validation rules through a Python CLI, FastAPI, or GitHub Actions. Review failed checks in an offline report.</p>
 <p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>pytest</code></p>
 <p><a href="https://github.com/pralav-25/dataset-gate/blob/main/docs/github-actions.md"><strong>Add a data-quality check ↗</strong></a> · <a href="https://github.com/pralav-25/dataset-gate">Code</a> · <a href="https://github.com/pralav-25/dataset-gate/actions/workflows/action-smoke.yml">See it run</a></p>
 </td>
@@ -52,7 +61,7 @@ I build **Python tools that make data easier to trust and software easier to und
 </picture>
 <h3>Interleave</h3>
 <p><strong>Break the code. See why. Test the fix.</strong></p>
-<p>Step through concurrency bugs one operation at a time. Rewind, try a different schedule, and share the exact execution that broke.</p>
+<p>Replay a race condition, change the order of operations, and test a fix. An optional local AI tutor explains the trace in your browser.</p>
 <p><code>TypeScript</code> <code>React</code> <code>Cloudflare D1</code></p>
 <p><a href="https://interleave-pralav.vercel.app"><strong>Open the lab ↗</strong></a> · <a href="https://github.com/pralav-25/interleave">Code</a> · <a href="https://github.com/pralav-25/interleave/blob/main/docs/MODEL.md">How it works</a></p>
 </td>
@@ -71,20 +80,18 @@ I build **Python tools that make data easier to trust and software easier to und
 </tr>
 </table>
 
-**Also on my workbench:** [Python Algorithm Lab](https://github.com/pralav-25/python-algorithm-lab)—readable algorithms with runnable examples and independent tests.
+[Python Algorithm Lab](https://github.com/pralav-25/python-algorithm-lab) collects my algorithm implementations, runnable examples, and independent tests.
 
-## Open-source work
+## Open source
 
-I investigate edge cases, reproduce failures, and submit focused fixes. These are
-**submitted upstream pull requests**; each link shows the current review and test status.
+As of December 2026, maintainers have merged [**33 of my pull requests across 20 external public repositories**](https://github.com/search?q=is%3Apr+author%3Apralav-25+is%3Amerged+-user%3Apralav-25+is%3Apublic&type=pullrequests).
 
-| Project | Proposed fix | Evidence |
-| :--- | :--- | :--- |
-| The Algorithms · Python | Keep power iteration from stopping early on negative dominant eigenvalues. | [Reproduction, numerical checks & review](https://github.com/TheAlgorithms/Python/pull/15465) |
-| The Algorithms · JavaScript | Find existing keys in singleton and constant arrays with interpolation search. | [Fix, regression tests & CI](https://github.com/TheAlgorithms/JavaScript/pull/1916) |
-| keon/algorithms | Avoid overflow and underflow when computing cosine similarity for finite vectors. | [Scaling fix & regression tests](https://github.com/keon/algorithms/pull/2784) |
-
-[All upstream pull requests](https://github.com/search?q=is%3Apr+author%3Apralav-25+-user%3Apralav-25&type=pullrequests)
+| Merged change | What I worked on |
+| :--- | :--- |
+| [pydash #599](https://github.com/dgilland/pydash/pull/599) | Fixed a regex replacement that could run twice at a string boundary and added regression tests. |
+| [IngeCAD #158](https://github.com/ingelibre/ingecad/pull/158) | Added 124 Hindi translations for saving, exporting, and recovering drawings. |
+| [python-utils #56](https://github.com/wolph/python-utils/pull/56) | Fixed elapsed-time calculations across daylight saving transitions. |
+| [fast-copy #143](https://github.com/planttheidea/fast-copy/pull/143) | Preserved the offset and length of a JavaScript `DataView` when copying it. |
 
 ## What I work with
 
@@ -96,12 +103,12 @@ I investigate edge cases, reproduce failures, and submit focused fixes. These ar
 
 ## Beyond the notebook
 
-I also edit **short-form and sports videos in DaVinci Resolve**. Code and a timeline are two different ways to turn a rough idea into something people can use—or watch.
+I edit **short-form and sports videos in DaVinci Resolve**.
 
 [See my video work ↗](https://www.instagram.com/ig_sinisterrrr/) · [Visit my portfolio ↗](https://pralav-singh-portfolio.vercel.app)
 
 <details>
-<summary><strong>A little more: engineering details & GitHub activity</strong></summary>
+<summary><strong>Engineering details and GitHub activity</strong></summary>
 
 Some smaller changes show how I approach the edges of a project:
 
@@ -121,4 +128,4 @@ Some smaller changes show how I approach the edges of a project:
 
 ---
 
-**Have an internship, an interesting dataset, or a project to talk about?** [Let's connect.](mailto:singhpralav07@gmail.com)
+**Have an internship, an interesting dataset, or a project to talk about?** [Email me](mailto:singhpralav07@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pralavsingh/)
