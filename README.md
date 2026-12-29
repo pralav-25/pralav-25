@@ -6,7 +6,7 @@
   <a href="https://pralav-25.github.io/shiftwatch/"><img src="assets/link-demo.svg" width="155" height="40" alt="Try the ShiftWatch dashboard"></a>
 </p>
 
-I'm Pralav, a B.Tech Artificial Intelligence student at SRMIST. I build Python tools for **model evaluation, data quality, and drift detection**. I'm looking for a data science or machine learning internship.
+I'm Pralav, a B.Tech Artificial Intelligence student at SRMIST. I build Python tools for **model evaluation, data quality, and drift detection** and contribute to [open-source libraries](#open-source). I'm looking for a data science or machine learning internship.
 
 ## What did the average miss?
 
@@ -14,12 +14,20 @@ I built [**Pairglass**](https://github.com/pralav-25/pairglass) to compare two m
 
 [**Inspect the 12 cases ↗**](https://pralav-25.github.io/pairglass/) · [Statistical method](https://github.com/pralav-25/pairglass/blob/main/docs/methodology.md) · [Run it in CI](https://github.com/pralav-25/pairglass#compare-your-own-results)
 
-## Recent builds
+## Open source
 
-- [**RingFind**](https://github.com/pralav-25/RingFind) · An iPhone prototype for visual search. Crop a screenshot on device before sending it to Google Lens, or use a separate shortcut to share the full image with permission.
-- [**RepoSentry**](https://github.com/pralav-25/RepoSentry) · A Python and Java desktop app that checks pinned dependencies against OSV advisories. Review findings by severity, keep scan history in SQLite, or export a CSV. [Sample repository](https://github.com/pralav-25/reposentry-demo)
+As of December 2026, maintainers have merged [**33 of my pull requests across 20 public repositories**](https://github.com/search?q=is%3Apr+author%3Apralav-25+is%3Amerged+-user%3Apralav-25+is%3Apublic&type=pullrequests).
 
-## More projects
+| Merged change | What changed for users |
+| --- | --- |
+| [pydash #599](https://github.com/dgilland/pydash/pull/599) | Fixed a bug that could replace the same match twice at a string boundary. Added regression tests for both ends of the string. |
+| [python-utils #56](https://github.com/wolph/python-utils/pull/56) | Elapsed time stays accurate when the clocks change for daylight saving time. |
+| [fast-copy #143](https://github.com/planttheidea/fast-copy/pull/143) | A copied `DataView` keeps its original byte range, even when it covers only part of a buffer. |
+| [Open-MSS #3288](https://github.com/Open-MSS/MSS/pull/3288) | The in-app installation guides now give separate setup steps for the collaboration and map servers. |
+
+I also contributed [124 Hindi translations for file handling and recovery in IngeCAD](https://github.com/ingelibre/ingecad/pull/158).
+
+## Selected projects
 
 <table>
 <tr>
@@ -78,24 +86,21 @@ I built [**Pairglass**](https://github.com/pralav-25/pairglass) to compare two m
 
 [Python Algorithm Lab](https://github.com/pralav-25/python-algorithm-lab) collects my algorithm implementations, runnable examples, and independent tests.
 
-## Open source
+## Other projects
 
-As of December 2026, maintainers have merged [**33 of my pull requests across 20 external public repositories**](https://github.com/search?q=is%3Apr+author%3Apralav-25+is%3Amerged+-user%3Apralav-25+is%3Apublic&type=pullrequests).
+- [**RingFind**](https://github.com/pralav-25/RingFind) · An iPhone prototype for visual search. Crop a screenshot on device before sending it to Google Lens, or use a separate shortcut to share the full image with permission.
+- [**RepoSentry**](https://github.com/pralav-25/RepoSentry) · A Python and Java desktop app that checks pinned dependencies against OSV advisories. Review findings by severity, keep scan history in SQLite, or export a CSV. [Sample repository](https://github.com/pralav-25/reposentry-demo)
 
-| Merged change | What I worked on |
-| :--- | :--- |
-| [pydash #599](https://github.com/dgilland/pydash/pull/599) | Fixed a regex replacement that could run twice at a string boundary and added regression tests. |
-| [IngeCAD #158](https://github.com/ingelibre/ingecad/pull/158) | Added 124 Hindi translations for saving, exporting, and recovering drawings. |
-| [python-utils #56](https://github.com/wolph/python-utils/pull/56) | Fixed elapsed-time calculations across daylight saving transitions. |
-| [fast-copy #143](https://github.com/planttheidea/fast-copy/pull/143) | Preserved the offset and length of a JavaScript `DataView` when copying it. |
-
-## What I work with
+<details>
+<summary><strong>Tools I use</strong></summary>
 
 | Data & ML | APIs & interfaces | Testing & delivery |
 | :--- | :--- | :--- |
 | Python · NumPy · pandas | FastAPI · SQLAlchemy | pytest · Ruff |
 | scikit-learn · SciPy | PostgreSQL · SQLite | Git · GitHub Actions |
 | Jupyter · Matplotlib | React · TypeScript · Tailwind | Reproducible experiments |
+
+</details>
 
 ## Beyond the notebook
 
